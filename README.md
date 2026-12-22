@@ -166,6 +166,6 @@ The game was designed so that data, logic and drawing are separated:
 
 ## Authors
 
-- **Flávio Emanuel Gomes Machado**
+- **Cauã Trindade Viana**
 
 Created as a Web Programming course project, for educational purposes.
