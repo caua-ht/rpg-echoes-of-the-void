@@ -1,4 +1,4 @@
-# Echoes of the Void
+[README.md](https://github.com/user-attachments/files/36882600/README.md)# Echoes of the Void
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -7,7 +7,7 @@
 **A browser-based survival RPG built with plain HTML, CSS and JavaScript.**
 Pick a class, pick a world, and survive the cold, the ocean and the ruins until you defeat the bosses that rule each one.
 
-### 🎮 [Play online](https://flaviomachaddo.github.io/rpg-echoes-the-void/)
+### 🎮 [Play online](https://caua-ht.github.io/rpg-echoes-of-the-void/)
 
 > No installation required. The game runs entirely in your browser.
 
@@ -26,7 +26,7 @@ Pick a class, pick a world, and survive the cold, the ocean and the ruins until 
 - [Project structure](#project-structure)
 - [Running locally](#running-locally)
 - [Customizing the game](#customizing-the-game)
-- [Authors](#authors)
+- [Author](#author)
 
 ---
 
@@ -121,7 +121,7 @@ No frameworks, no build tools and no backend or database.
 ## Project structure
 
 ```
-rpg-echoes-the-void/
+rpg-echoes-of-the-void/
 ├── index.html          # Home
 ├── regras.html         # Rules
 ├── personagem.html     # Character (class carousel)
@@ -145,8 +145,8 @@ rpg-echoes-the-void/
 No build step is needed.
 
 ```bash
-git clone https://github.com/FlavioMachaddo/rpg-echoes-the-void.git
-cd rpg-echoes-the-void
+git clone https://github.com/caua-ht/rpg-echoes-of-the-void.git
+cd rpg-echoes-of-the-void
 ```
 
 Then open `index.html` in any modern browser.
@@ -164,8 +164,8 @@ The game was designed so that data, logic and drawing are separated:
 | Change the colors of the site | CSS variables at the top of `css/style.css` |
 | Replace a monster image | The matching file in `img/monstros/` |
 
-## Authors
+## Author
 
-- **Cauã Trindade Viana**
+**Cauã Trindade Viana** (this version)
 
-Created as a Web Programming course project, for educational purposes.
+Originally built as a pair project for a Web Programming course, for educational purposes.
